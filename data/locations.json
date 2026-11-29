@@ -3,7 +3,7 @@
     "num": "12",
     "name": "J2 Dining",
     "firstSeen": "2026-08-08",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "itemCount": 101,
     "mealNames": [
       "Breakfast",
@@ -36,9 +36,13 @@
     "num": "03",
     "name": "Kins Dining",
     "firstSeen": "2026-08-21",
-    "lastSeen": "2026-11-28",
-    "itemCount": 0,
-    "mealNames": []
+    "lastSeen": "2026-11-29",
+    "itemCount": 121,
+    "mealNames": [
+      "Breakfast",
+      "Lunch",
+      "Dinner"
+    ]
   },
   "08": {
     "num": "08",
@@ -55,7 +59,7 @@
     "num": "12(a)",
     "name": "JCL Dining",
     "firstSeen": "2026-08-22",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "itemCount": 0,
     "mealNames": []
   }
